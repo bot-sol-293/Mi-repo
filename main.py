@@ -213,4 +213,4 @@ while True:
                 return f"{lado} {len(pos[lado])}/{MAXP} USDT ${bal[lado]:.2f} VENTAS {ventas[lado][0]} Acum%+ {acum[lado][0]:+.2f}% Acum%- {acum[lado][1]:+.2f}% Ganancia {ventas[lado][1]:+.2f} ABIERTAS: {abiertas(lado,pr)}"
             log(f"💓 LATIDO DEMO - {resumen('OKX',precios)} || {resumen('BINANCE',pb)} || {resumen('BYBIT',py)} || DIAG: {diag} - V152")
     except Exception as e:print(f"[ERR loop]: {e}",flush=True)
-    time.sleep(0.5)
+    time.sleep(0.5) 
